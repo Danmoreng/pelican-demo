@@ -1,0 +1,10 @@
+/build/
+/checks/
+/dist/
+__pycache__/
+*.obj
+*.pdb
+*.pyc
+.vs/
+.env
+.env.*

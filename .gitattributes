@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Preserve the original brief, including its Windows line endings.
+prompt.txt -text
+*.png binary
+*.gif binary
+*.jpg binary
+*.ps1 text eol=crlf
