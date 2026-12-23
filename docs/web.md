@@ -16,6 +16,8 @@ The WebGL port started with a question. Could the same 1080p demo run directly f
 
 The page saves 3,648 bytes against the Windows build. The browser provides WebGL, Web Audio and the animation scheduler. The size above counts every byte of the file before any HTTP compression. The screenshots in this repository are for the documentation and link previews. The player makes no additional requests.
 
+On the public GitHub Pages URL, both Chrome and Edge received a **12,559-byte gzip response body** in a single request. That figure excludes HTTP headers and can vary with server compression. The downloaded file, a clean rebuild from the Git snapshot and the checked-in HTML had identical SHA-256 digests.
+
 ## What happens when you open it
 
 1. The [decoder](../web/codec.mjs) expands the text block into CSS, a full-screen triangle, shared GLSL and four fragment programs. The [build script](../web/build.mjs) uses Roadroller's context model and a 95-symbol rANS stream. All digits fit in printable ASCII. Terser minifies the player. The build checks that the decoder restores the exact source.
@@ -52,10 +54,16 @@ python web/compare.py checks/native
 
 On the test machine, Chrome 159 used ANGLE over Direct3D 11 on an NVIDIA GeForce RTX 5080 Laptop GPU. One local 82-second run submitted 8,213 distinct frames, about 100 per second. These are draw submissions on that machine. Display refresh rate and GPU speed vary.
 
+- After a single click, the public page completed two consecutive loops in Chrome. Both restarts went from 81.992 seconds of audio time back to zero.
 - The first frame, wrapped frame and unwrapped endpoint matched pixel for pixel at 1920 × 1080. The test also captures second 81 and the last frame at 60 fps.
-- Across 13 Windows reference frames, the largest mean absolute channel difference was 0.253 on a 0–255 scale, in the tunnel. Small differences in shader arithmetic are visible in the measurements.
-- Comparing the full stereo output to the Windows WAV gave 80.23 dB signal-to-error ratio. The mean absolute difference was 0.27 in 16-bit sample units. This test compares the buffers before playback.
 - The standalone HTML has SHA-256 `c435656bea60a0823bcda07b9f2cd326097576a61f2072a65e3da3b34441bf76`.
+
+The capture tests ran against the public page on two GPUs. The table compares each browser to the Windows renders and the complete 48 kHz WAV. Image error is the largest mean absolute channel difference across 13 frames, on a 0–255 scale. The largest difference was in the tunnel on both GPUs. The sound comparison uses the decoded buffers before playback.
+
+| Browser and GPU | Image error | Mean error per 16-bit sample | Signal-to-error ratio | First and last frame |
+| --- | ---: | ---: | ---: | --- |
+| Chrome 159 · GeForce RTX 5080 Laptop | 0.253 | 0.270 | 80.23 dB | Identical |
+| Edge 159 · Radeon 610M | 0.366 | 0.534 | 74.86 dB | Identical |
 
 ## Hosting
 
