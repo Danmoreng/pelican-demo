@@ -4,7 +4,7 @@
 
 The conversation took place in German. This English translation follows the visible messages from the initial request through delivery. Section headings are editorial. Local file links now point to the published files. Sizes and timings in the progress updates describe intermediate builds. See the [release measurements](validation.md) for final values.
 
-The [build journal](making-of.md) pairs the implementation steps with source files, commands and before-and-after frames. The transcript omits terminal output and the subsequent discussion about publishing the repository.
+The [build journal](making-of.md) pairs the implementation steps with source files, commands and before-and-after frames. The transcript omits terminal output and the subsequent discussion about publishing the repository. [The later WebGL request](#the-webgl-follow-up) appears as a separate excerpt.
 
 ## The Windows request
 
@@ -116,3 +116,19 @@ The standalone EXE runs full screen, loops every 82 seconds and exits with **Esc
 All ten scenes, the procedural score and numerical light-ray calculation for the black hole are in place. The opening and closing images match pixel for pixel.
 
 The tests passed in the background without taking over your desktop. I therefore didn’t interactively test full screen or speaker output. The eleven reference images mentioned in the brief were missing from the folder, so I used the written description for the art direction.
+
+## The WebGL follow-up
+
+Selected messages from the later conversation, translated from German. The [web build notes](web.md) cover the implementation, byte count and tests.
+
+**Danmoreng**
+
+We’ve made this tiny GPU demo for Windows. Can you take the same 20-kilobyte demo and put it in a browser using WebGL? I’d like to host it on GitHub Pages so people can watch it render directly in their browser instead of playing a video. Can we get it down to 20 kilobytes there too, or does the browser need extra overhead? How small can you make the same 1080p demo with WebGL shaders?
+
+**Danmoreng**
+
+Does it run in an endless loop in the browser? I think that was the idea behind the animation, right?
+
+**Codex**
+
+Yes, that was the idea. After one click, the demo and its soundtrack loop seamlessly every 82 seconds. I tested the transition in the browser. Switching tabs pauses the demo, and one click resumes it.

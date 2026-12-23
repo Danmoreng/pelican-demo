@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang=en>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Pelican · 82 seconds of WebGL in 16 KiB</title>
+<meta name=twitter:card content=summary_large_image>
+<meta property=og:image content=https://danmoreng.github.io/pelican-demo/images/pelican.png>
+<meta name=description content="A pelican cycles through graphics history. Live 1080p shaders and stereo sound in one HTML file.">
+<link rel=icon href=data:,>
+<style id=theme>
+*{margin:0}
+body{display:grid;min-height:100dvh;place-items:center;background:#06030e;color:white;font:bold min(1.35vw,2.4dvh) Arial,sans-serif}
+main{position:relative;width:min(100vw,177.778dvh)}
+canvas{display:block;width:100%}
+aside{position:absolute;inset:0;text-align:center;padding:36% 0 0 54%;background:radial-gradient(ellipse 32% 30% at 77% 77%,#110423 22%,transparent)}
+b{display:block;font:italic 1000 5.3em/.95 Arial;letter-spacing:-.08em;text-shadow:-.024em -.016em #00e4ff,.035em .035em #f09}
+small{display:block;margin:1.2em;letter-spacing:.18em}
+button{color:#160421;background:#ffed60;font:inherit;border:0;border-radius:4em;padding:.9em 1.7em;cursor:pointer}
+button:enabled:before{content:'\25b6  '}
+button:hover{background:white}
+@media(max-aspect-ratio:1){body{font-size:3.3vw}aside{position:static;padding:8% 0 0}}
+</style>
+<main>
+<canvas id=screenGL width=1920 height=1080></canvas>
+<aside id=panel>
+<b>PELICAN</b>
+<small>WEBGL 2 · 1080P · 82 S</small>
+<button id=play disabled>Loading…</button>
+</aside>
+</main>
+<script id=packed type=text/plain>/*DATA*/</script>
+<script>/*PLAYER*/</script>

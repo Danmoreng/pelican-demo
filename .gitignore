@@ -1,6 +1,7 @@
 /build/
 /checks/
 /dist/
+/web/node_modules/
 __pycache__/
 *.obj
 *.pdb

@@ -1,6 +1,6 @@
 # What the release tests cover
 
-[Project](../README.md) · [Build journal](making-of.md) · [Recorded timings](measurements/gpu-1080p.txt)
+[Project](../README.md) · [Build journal](making-of.md) · [Recorded timings](measurements/gpu-1080p.txt) · [Browser tests](web.md#measurements)
 
 ## Size and reproducibility
 
