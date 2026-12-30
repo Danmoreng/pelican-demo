@@ -18,7 +18,9 @@ try {
   const errors = [], movies = new Set()
   page.on('pageerror', e => errors.push(e.message))
   page.on('response', r => { if (r.status() >= 400) errors.push(r.status() + ' ' + r.url()) })
-  page.on('console', m => { if (m.type() === 'error') errors.push(m.text().slice(0, 260)) })
+  page.on('console', m => {
+    if (m.type() === 'error') errors.push(m.location().url + ' ' + m.text().slice(0, 260))
+  })
   page.on('request', r => { if (r.url().endsWith('.mp4')) movies.add(r.url()) })
   // Do not touch the system clipboard.
   await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', {
