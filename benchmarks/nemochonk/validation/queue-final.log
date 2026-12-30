@@ -1,0 +1,7 @@
+No backpressure, 50 ms stereo frames = 2400
+First call permits 0, received 2400 of 2400, identical yes
+First call permits 277, received 2400 of 2400, identical yes
+First call permits 800, received 2400 of 2400, identical yes
+First call permits 1024, received 2400 of 2400, identical yes
+First call permits 1800, received 2400 of 2400, identical yes
+Repeated partial writes, received 2400 of 2400, identical yes

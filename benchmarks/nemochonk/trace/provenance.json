@@ -1,0 +1,14 @@
+{
+  "pi_format": 3,
+  "original_session": "2026-12-30T06-25-59-643Z_01a2c5a0-7f5a-722e-8d40-73fea53f4e3a.jsonl",
+  "original_sha256": "4f255a210753024eb2c8ab083023db4667ced46791ab45a9df650b74768fe30e",
+  "original_bytes": 43610263,
+  "published_sha256": "6d5d6f5fbca3f108eb8d4627070c4d1bf93d0fb6e1fe4232a965f6c9ca987168",
+  "published_bytes": 43609933,
+  "account_substitutions": 208,
+  "host_schedule_masks": 3,
+  "detached_pngs": 46,
+  "original_request": "c9b5fbc5a4673a6e929b2b0180b2b9d6323e06f5a25048419a6d4d2b67912347",
+  "published_request": "d7f9f0c7cb0000bce9e3299d87108c902ddb4b2618df3a369e49e368c30b5661",
+  "scope": "Pi session remains complete. The Linux owner and group name and workstation schedule are masked. Detached PNGs restore without re-encoding."
+}

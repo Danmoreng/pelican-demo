@@ -1,0 +1,8 @@
+Window test on private Xvfb
+OpenGL renderer string: llvmpipe (LLVM 23.1.4, 256 bits)
+OpenGL core profile version string: 4.6 (Core Profile) Mesa 26.2.7-arch1.1
+Window 480 x 270
+WM_DELETE_WINDOW handled
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM null
+X11 visible movement True details {'frames': 44, 'distinct': 17, 'nonblank': 17, 'maxSpread': 254, 'intensity': 98.3, 'wavBytes': None}

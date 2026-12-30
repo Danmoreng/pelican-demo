@@ -1,0 +1,263 @@
+You are a world-class demoscene programmer, technical artist, shader mathematician, size-coding specialist and electronic music composer. Create a spectacular, competition-quality, 82-second real-time audiovisual demoscene executable featuring a pelican riding a bicycle through an escalating journey across the history of computer graphics, culminating in a physically simulated black hole and a perfectly seamless return to the opening drawing.
+
+Use this text brief as the sole creative reference. No reference images are supplied. Base composition, art direction, camera angles, colors and scene progression on the written timeline.
+
+The entire production must feel like one continuous, increasingly extraordinary journey.
+
+TECHNICAL CONSTRAINTS
+
+- Target platform: Linux x86-64.
+- Hard target: 20,480 bytes for the final compressed executable.
+- Write the production in C++, GLSL and size-optimized x86-64 assembly where beneficial.
+- Render everything procedurally in real time using mathematical formulas evaluated on the GPU.
+- No external textures, images, fonts, meshes, models, audio samples, videos or downloaded assets.
+- No game engines or heavyweight frameworks.
+- Use signed distance fields, sphere tracing, analytic geometry, procedural noise, domain repetition, fractals and procedural material generation.
+- Generate the entire soundtrack through real-time synthesis.
+- Target 1920×1080 at 60 FPS on a modern desktop GPU, with adaptive internal resolution if necessary.
+- Use aggressive shader minification, shared mathematical functions, compiler optimization, stripping, minimal startup code and executable compression.
+- The executable must be self-contained apart from standard system graphics, windowing and audio libraries.
+- Measure and report the actual executable size. Continue optimizing until the target is reached or all reasonable size-reduction techniques have been exhausted.
+
+ARTISTIC DIRECTION
+
+The central character is a charming white pelican with a long orange beak, expressive black eyes, black-tipped wings, slender orange legs and, as the journey progresses, a flowing red scarf. It rides a detailed bicycle with rotating wheels, individual spokes, pedals, handlebars, saddle, frame, chainring and a glowing headlight.
+
+Maintain a consistent, recognizable character silhouette throughout every graphical transformation.
+
+Animate the pelican with convincing physical movement. Its feet must remain attached to opposing pedals, its body gently bobs with each revolution, its neck compensates for motion, its wings articulate naturally, and its scarf responds to speed, turbulence and direction.
+
+The bicycle wheels must rotate consistently with forward motion. Include convincing steering, leaning, banking, suspension movement, contact shadows and momentum.
+
+The pelican is the emotional anchor of the entire production.
+
+EXACT CINEMATIC TIMELINE
+
+00:00–00:06 — THE ORIGINAL DRAWING
+
+Begin with an intentionally simple, charming, almost childish vector drawing on a pure white background.
+
+A white pelican outlined in thick, slightly imperfect black strokes rides a red bicycle toward the right. Give it a circular head, tiny black pupil, oversized orange beak, pale gray oval wing and simple stick-like orange legs. Add a hand-drawn yellow sun with radiating lines in the upper-right corner and a thin green grassy ground line.
+
+The drawing should look deceptively simple, as if created in a basic vector editor.
+
+The pelican starts pedaling. The wheels turn, the ground scrolls and the drawing gradually comes alive.
+
+00:06–00:11 — 8-BIT HANDHELD ERA
+
+The smooth outlines progressively snap onto a pixel grid. The white background transforms into a nostalgic four-shade yellow-green monochrome handheld display.
+
+Build a detailed pixel-art pelican and bicycle with animated spokes, scrolling tiled ground, layered mountains, drifting pixel clouds, limited-color dithering, subtle LCD persistence and horizontal display artifacts.
+
+The transformation must occur directly on the moving character without interrupting its pedaling cycle.
+
+00:11–00:16 — 16-BIT DEMOSCENE
+
+The monochrome palette erupts into vibrant color through synchronized horizontal raster bars.
+
+Transform the world into an extravagant early-1990s Amiga-style demoscene with rainbow copper bars, a perspective checkerboard floor, parallax pixel mountains, shimmering water, starfields, CRT scanlines, colorful sinusoidal scrolling typography and a richly shaded pixel-art pelican.
+
+Introduce increasingly sophisticated lighting and dimensionality. The pixelated character begins developing genuine three-dimensional volume.
+
+00:16–00:22 — SYNTHWAVE WIREFRAME
+
+The pixel grid stretches into a three-dimensional neon wireframe world.
+
+Reveal a magnificent retro-futuristic landscape with glowing cyan wireframe mountains, a reflective magenta grid highway, a giant striped orange-yellow sunset, deep violet skies and sparkling stars.
+
+The pelican becomes a luminous cyan wireframe model with a bright orange beak, flowing red scarf and glowing pink bicycle.
+
+Create beautiful reflections underneath the character, soft volumetric glow, bloom and atmospheric perspective.
+
+Gradually pull the camera backward to reveal the scale of the environment.
+
+00:22–00:30 — CINEMATIC PROCEDURAL 3D
+
+The neon grid fills with physically shaded surfaces. Wireframe mountains become distant coastal hills. The enormous synthwave sun transforms into natural golden-hour sunlight.
+
+Reveal a beautifully rendered three-dimensional pelican riding a teal vintage bicycle along a tropical coastal road.
+
+Include procedural palm trees, moving foliage, roadside fences, ocean reflections, distant islands, soft clouds, asphalt detail, warm sunlight, ambient occlusion, soft shadows, subtle depth of field and motion blur.
+
+Give the pelican soft feather-like surface detail, glossy eyes, a slightly translucent orange beak and a naturally fluttering red scarf.
+
+The camera tracks alongside the bicycle at a cinematic low angle. Introduce a gentle orbit toward the rear as the pelican accelerates.
+
+This scene should feel remarkably polished and almost like a high-end animated short, despite being entirely procedural.
+
+00:30–00:39 — THE FRACTAL UNIVERSE
+
+The road begins bending upward. The surrounding landscape recursively folds into itself.
+
+The pelican spreads its wings while remaining on the bicycle and launches into an impossible three-dimensional fractal environment.
+
+Transition into a dynamic rear-facing chase camera as it flies through enormous interconnected spherical cavities, recursive tunnels, Apollonian structures and intricate mathematical formations.
+
+Use reflective metallic surfaces, translucent glass-like spheres, iridescent blue and fiery orange materials, recursive reflections, rich ambient occlusion and dramatic interior lighting.
+
+The camera rolls, dives and banks through narrow openings alongside the pelican. Create an overwhelming sensation of depth, speed and infinite scale.
+
+Synchronize the flight choreography with the music.
+
+00:39–00:46 — ASCII REALITY
+
+The fractal surfaces progressively break down into luminous green characters against a nearly black background.
+
+Convert the entire dynamically rendered scene into genuine procedural ASCII art using compact, mathematically generated glyphs selected according to luminance, orientation and surface detail.
+
+The pelican, bicycle, spinning wheels, scarf and surrounding fractals must remain clearly recognizable.
+
+Include phosphor persistence, subtle green bloom, scanlines, cascading symbols and terminal-like digital interference.
+
+Rotate smoothly back toward a recognizable side profile.
+
+The ASCII characters begin detaching from the environment, floating into depth and becoming individual stars.
+
+00:46–00:55 — INTO THE COSMOS
+
+The green characters ignite into a breathtaking full-color universe.
+
+Reveal the fully rendered pelican flying on a golden bicycle through deep space, surrounded by procedural galaxies, glowing pink and purple nebulae, thousands of stars, distant planets, asteroids and a magnificent Saturn-like ringed planet.
+
+Give the pelican a playful, colorful futuristic visor. Its red scarf streams behind it.
+
+Additional pelicans on bicycles fly past at extraordinary speeds, leaving elegant blue, violet, pink and white luminous trails.
+
+Use dynamic camera tracking, strong parallax, controlled motion blur, gravitational-looking trajectories and sweeping cinematic camera movements.
+
+The soundtrack reaches its most energetic and triumphant section.
+
+00:55–01:03 — GRAVITATIONAL CAPTURE
+
+Pull the camera far back to reveal a massive black hole emerging at the center of the universe.
+
+The pelicans begin orbiting it in increasingly tight spirals, their colored trails drawing beautiful three-dimensional curves around the gravitational center.
+
+Stars and nebulae visibly distort around the black hole. The camera accelerates toward it while the pelicans spiral inward, becoming progressively redshifted, dimmer and less visible.
+
+The playful journey transforms into something immense, mysterious and awe-inspiring.
+
+01:03–01:15 — THE BLACK HOLE
+
+Make this the technical and visual masterpiece of the entire production.
+
+Render a scientifically grounded, cinematic Schwarzschild black hole with genuine relativistic gravitational lensing.
+
+Numerically integrate light rays along null geodesics in Schwarzschild spacetime inside the fragment shader. Exploit spherical symmetry to reduce each ray to its orbital plane and use an efficient numerical integration scheme with suitable step-size control.
+
+Do not substitute a simple radial distortion or screen-space swirl for relativistic ray integration.
+
+Include:
+
+- A perfectly dark central black-hole shadow.
+- A thin, intensely luminous photon ring.
+- A turbulent, rotating, optically thin accretion disk.
+- Brilliant white-hot inner regions transitioning through golden yellow, orange and deep red.
+- Gravitationally lensed images of the far side of the disk appearing above and below the shadow.
+- Relativistic Doppler beaming and asymmetric brightness.
+- Gravitational redshift.
+- Strongly distorted background stars and nebulae.
+- Multiple disk intersections where computationally practical.
+- Beautiful high-dynamic-range emission, restrained bloom and cinematic tone mapping.
+
+Slowly orbit the camera around the black hole, changing the apparent inclination of the accretion disk from a dramatic oblique view to an almost edge-on perspective.
+
+The glowing disk should sweep diagonally across the frame while the surrounding universe bends around the central darkness.
+
+The music becomes vast, deep, haunting and almost orchestral.
+
+01:15–01:22 — THE INFINITE LOOP
+
+This is the most important creative moment.
+
+The accretion disk becomes increasingly bright. Its colors gradually bleach toward white as the stars, nebulae and surrounding universe dissolve into pure white light.
+
+The black hole itself remains perfectly black.
+
+Its enormous circular silhouette contracts smoothly into a simple black dot on an otherwise completely white background.
+
+Hold this minimal composition for a brief, deliberate moment.
+
+Then begin a continuous camera zoom outward.
+
+The black dot is revealed to be the pupil of the original hand-drawn pelican.
+
+Its circular eye outline appears around the dot, followed by its head, orange beak, curved neck, oval body, simple wings, orange legs, red bicycle, green ground line and yellow sun.
+
+Return precisely to the original opening composition and drawing style.
+
+The pelican is still pedaling.
+
+Match the camera position, character pose, wheel rotation, background position, animation phase and musical timing at the final loop boundary so that playback can repeat forever without any visible or audible discontinuity.
+
+The entire universe was inside the pelican's eye.
+
+TRANSITION REQUIREMENTS
+
+Every scene must transform continuously into the next.
+
+Absolutely no hard cuts, disconnected scene changes, loading screens, arbitrary fades to black, slideshows or generic crossfades between unrelated renders.
+
+Use shared geometry, continuous animation parameters, procedural material interpolation, coordinate transformations, progressive pixelization, changing rendering techniques, camera movement and mathematically driven environmental transformations.
+
+Maintain a single global timeline and a persistent animated character rig across all scenes.
+
+The viewer should feel as though the same pelican has traveled through increasingly sophisticated representations of reality.
+
+SOUNDTRACK
+
+Compose an original, fully procedural, synchronized electronic soundtrack using compact real-time synthesis.
+
+Use 120 BPM in 4/4 time, giving exactly 41 bars across 82 seconds.
+
+Begin with a simple, playful melodic motif. Develop it through:
+
+- Minimal toy-like plucks.
+- Monochrome handheld chiptune.
+- Energetic 16-bit tracker music.
+- Rich analog synthwave.
+- Warm cinematic electronic instrumentation.
+- Complex fractal arpeggios.
+- Glitching digital percussion.
+- Euphoric cosmic synthesizers.
+- Deep gravitational bass and atmospheric harmonics.
+- A delicate return to the original melody.
+
+Keep the same recognizable musical motif throughout the journey. Synchronize major visual transformations, camera movements, acceleration, lighting pulses and gravitational events with the composition.
+
+Generate drums, bass, leads, pads, atmospheric effects, delay and reverb mathematically. No external audio assets.
+
+Make the soundtrack loop sample-accurately.
+
+IMPLEMENTATION AND OPTIMIZATION
+
+Approach this as a serious demoscene competition entry.
+
+Build reusable procedural primitives for the pelican, bicycle, environments, materials and animation. Reuse mathematical functions and geometry aggressively across scenes.
+
+Use a minimal native executable, compact shader source, procedural instancing, shared noise functions, distance-field operations, efficient ray marching, analytic intersections, compact audio synthesis and carefully selected assembly routines.
+
+Develop a functional version first, then repeatedly compile, execute, inspect, profile, compress and improve it.
+
+Capture and visually inspect representative frames at 1, 9, 12, 19, 25, 34, 42, 50, 58, 66, 74, 78 and 82 seconds. Compare them against the written brief and the requirements for each scene. Correct anatomical errors, broken bicycle geometry, poor lighting, visual artifacts, weak transitions and inconsistent character proportions.
+
+Verify the full animation, actual binary size, shader compilation, soundtrack synchronization, numerical stability of the black-hole renderer and seamless loop.
+
+Do not stop at a prototype, conceptual explanation, pseudocode or simplified mockup. Implement the entire production. Do not silently omit difficult scenes or fake technical features.
+
+DELIVERABLES
+
+Provide:
+
+1. The finished Linux x86-64 executable.
+2. Complete, readable C++, GLSL and assembly source code.
+3. A reproducible build and compression script.
+4. A development mode supporting arbitrary timeline seeking and frame capture.
+5. An 82-second rendered preview video with synchronized audio, if the environment supports rendering.
+6. A concise technical breakdown including measured binary size, compression ratio, rendering performance and any remaining limitations.
+
+Work autonomously through implementation, testing, debugging, visual refinement and size optimization. Make reasonable creative and technical decisions without asking follow-up questions.
+
+The final result should begin as an amusingly simple drawing, evolve into an astonishing demonstration of procedural computer graphics and mathematical physics, and end with an elegant visual revelation that makes the viewer immediately want to watch the entire loop again.
+
+Make every byte count.

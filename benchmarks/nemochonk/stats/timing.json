@@ -1,0 +1,79 @@
+{
+  "stages": [
+    {
+      "session": "start",
+      "start": "2026-12-30T07:25:59+01:00",
+      "end": "2026-12-30T08:23:51+01:00",
+      "seconds": 3471.4,
+      "requests": 208,
+      "images_read": 36,
+      "tool_calls": 216,
+      "failed_tool_calls": 12,
+      "assistant_tokens": 193059,
+      "generated_with_compaction": 193059,
+      "decode": 107.405,
+      "mtp_accept_pct": 71.1483,
+      "reused": 34702665,
+      "new": 275501,
+      "reused_pct": 99.2124,
+      "max_input": 275501,
+      "max_total": 276372,
+      "compactions": []
+    },
+    {
+      "session": "resume",
+      "start": "2026-12-30T08:24:57+01:00",
+      "end": "2026-12-30T08:44:30+01:00",
+      "seconds": 1173.2,
+      "requests": 91,
+      "images_read": 9,
+      "tool_calls": 90,
+      "failed_tool_calls": 6,
+      "assistant_tokens": 57841,
+      "generated_with_compaction": 67191,
+      "decode": 93.776,
+      "mtp_accept_pct": 73.6523,
+      "reused": 13975790,
+      "new": 253622,
+      "reused_pct": 98.2176,
+      "max_input": 330718,
+      "max_total": 330964,
+      "compactions": [
+        {
+          "seconds": 127.6,
+          "trigger": "threshold",
+          "tokens_before": 330964,
+          "tokens_after": 42118,
+          "summaries": 2,
+          "tokens": 9350
+        }
+      ]
+    },
+    {
+      "session": "resume",
+      "start": "2026-12-30T08:45:15+01:00",
+      "end": "2026-12-30T08:51:52+01:00",
+      "seconds": 396.5,
+      "requests": 28,
+      "images_read": 1,
+      "tool_calls": 27,
+      "failed_tool_calls": 0,
+      "assistant_tokens": 30960,
+      "generated_with_compaction": 30960,
+      "decode": 110.98,
+      "mtp_accept_pct": 72.8875,
+      "reused": 3205263,
+      "new": 39311,
+      "reused_pct": 98.7884,
+      "max_input": 131993,
+      "max_total": 132548,
+      "compactions": []
+    }
+  ],
+  "active_seconds": 5041.1,
+  "elapsed_seconds": 5152.602,
+  "requests": 327,
+  "out": 291210,
+  "tps": 104.267,
+  "mtp_accept_pct": 71.91
+}

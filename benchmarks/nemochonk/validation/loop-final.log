@@ -1,0 +1,6 @@
+Window test on private Xvfb
+OpenGL renderer string: llvmpipe (LLVM 23.1.4, 256 bits)
+OpenGL core profile version string: 4.6 (Core Profile) Mesa 26.2.7-arch1.1
+Window 480 x 270
+WM_DELETE_WINDOW handled
+X11 visible movement True details {'frames': 218, 'distinct': 201, 'nonblank': 202, 'maxSpread': 255, 'intensity': 84.32, 'wavBytes': 19475256}

@@ -1,0 +1,6 @@
+# Preserve the benchmark bytes when automatic line conversion is enabled.
+* -text
+*.png binary
+*.jpg binary
+trace/records.jsonl -diff
+trace/index.html -diff

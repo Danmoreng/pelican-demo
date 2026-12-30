@@ -1,0 +1,79 @@
+{
+  "size": 19816,
+  "sha256": "1532b6ac0e6b65a937ee8a421d8e43caea60a8a774d624a704147da85839dba4",
+  "captures": {
+    "0": {
+      "seconds": 86.547,
+      "sha256": "dde28766785745039c7fb9d7bde4d91588a4d41d86a65853947fff81763ee526"
+    },
+    "1": {
+      "seconds": 0.4071,
+      "sha256": "349e9ae410b183b45611f3776ab5cb41df1f5feac32860441f57dffe858d2164"
+    },
+    "9": {
+      "seconds": 0.4051,
+      "sha256": "c0aaec81af0d3c0214531c3fb55770d9c1766a6b2dac0e6dccc6abdb4b3429a4"
+    },
+    "12": {
+      "seconds": 0.4146,
+      "sha256": "af664407759b80450856ae3475ecfc6e222942312fd43e5a577f97cf812ad4ec"
+    },
+    "19": {
+      "seconds": 0.4421,
+      "sha256": "8fa58ca3ecb1a80996672c4f2841be20fc289858e274aaf2a3752118b721570e"
+    },
+    "25": {
+      "seconds": 0.4491,
+      "sha256": "ccbef75693ccda233ed1d0e559170241e672d02cce6f26162b3acf4e7af9cc04"
+    },
+    "34": {
+      "seconds": 0.4442,
+      "sha256": "bd1751edffed50a3a77ccb8e13073edb8663b936fdf9fa1861d238edbd4443a2"
+    },
+    "42": {
+      "seconds": 0.4452,
+      "sha256": "d707ea626f37cf10c60dc58999b0fb8fec5bc8d60aa9c2632eb43ad2858f49dd"
+    },
+    "50": {
+      "seconds": 0.4231,
+      "sha256": "72e84c88d28148a5a4362b26c976019c3008b7f8e7e707ac345d5fee2036ae62"
+    },
+    "58": {
+      "seconds": 0.405,
+      "sha256": "b5f1e9a18fd3157da6e642ffc01e23425e454a8915098ad19976200b2828c7e6"
+    },
+    "66": {
+      "seconds": 0.4065,
+      "sha256": "03e5f6a5e5dbd45c60959e30b16ffe0886088f3c975677600c647551edfd1a76"
+    },
+    "74": {
+      "seconds": 0.4237,
+      "sha256": "0bd0a980a1a68cc204ec35b2b810702da45331e3b19432b1d827cffc5eed7b8a"
+    },
+    "78": {
+      "seconds": 0.4102,
+      "sha256": "c3377320df06f33ea23021bb3ed1f3d9c9ddbfa42954378a961510b2dbcf5679"
+    },
+    "80.5": {
+      "seconds": 0.4134,
+      "sha256": "f3775d0194d1aa55900ef20416af5442dc7f3dcf8dae7a5d34932dca9c6f0ffe"
+    },
+    "81.5": {
+      "seconds": 0.413,
+      "sha256": "1acdaf2dc9ce981b0b43ecaf9c9437ed111ec5a70e3de7518174c186320cb0e0"
+    },
+    "82": {
+      "seconds": 0.4114,
+      "sha256": "dde28766785745039c7fb9d7bde4d91588a4d41d86a65853947fff81763ee526"
+    }
+  },
+  "audio_seconds": 1.2384,
+  "audio": [
+    2,
+    2,
+    48000,
+    3936000
+  ],
+  "sound_sha256": "39c653adca45b77db48a8b772623582c4a3ee6b169ef8277752ce6a16158945b",
+  "seam_exact": true
+}

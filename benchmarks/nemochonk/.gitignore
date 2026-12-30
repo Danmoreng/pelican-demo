@@ -1,0 +1,9 @@
+/demo/build/
+/demo/captures/
+/demo/pelican
+/demo/*.bmp
+/demo/*.mp4
+/demo/*.wav
+/trace/pi-session.jsonl
+/pelican-pi.jsonl
+__pycache__/
