@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare Astra (OpenAI Codex) and Mistral 5 Nano on the 20 KiB pelican challenge. Scrub two demos together and inspect the local model's Pi session.">
+  <meta property="og:title" content="Pelican · One brief, two pelicans">
+  <meta property="og:description" content="Two 82-second demo programs, each under 20 KiB. Compare them scene by scene and switch soundtracks.">
+  <meta property="og:image" content="https://danmoreng.github.io/pelican-demo/benchmarks/media/astra/19.webp">
+  <meta name="color-scheme" content="light">
+  <title>Pelican · Model benchmark</title>
+  <link rel="icon" href="pelican.svg">
+  <link rel="stylesheet" href="compare.css">
+  <script defer src="compare.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <a class="brand" href="./"><img src="pelican.svg" alt="" width="44" height="44">Pelican</a>
+    <div class="edition">Model benchmark</div>
+    <nav aria-label="Project">
+      <a href="#results">Results</a>
+      <a href="trace/">Pi trace</a>
+      <a href="https://github.com/Danmoreng/pelican-demo">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section aria-labelledby="headline">
+      <div class="intro">
+        <h1 id="headline">One brief, <em>two pelicans.</em></h1>
+        <p>Make a pelican ride through the history of computer graphics in <strong>82 seconds</strong>. Fit the whole program, music included, into <strong>20 KiB</strong>.</p>
+      </div>
+      <div id="deck">
+        <div class="pair">
+          <figure>
+            <figcaption><span class="mark a">A</span><h2>Astra</h2><span class="model">OpenAI Codex</span><span class="bytes">19,968 B</span></figcaption>
+            <div class="screen">
+              <video playsinline muted preload="none" aria-label="Astra release preview" data-src="media/astra.mp4"></video>
+              <img src="media/astra/19.webp" width="960" height="540" alt="Astra's cyan wireframe bird on a reflective pink grid at 19 seconds">
+            </div>
+          </figure>
+          <figure>
+            <figcaption><span class="mark b">B</span><h2>NemoChonk</h2><span class="model">Mistral 5 Nano</span><span class="bytes">19,816 B</span></figcaption>
+            <div class="screen">
+              <video playsinline muted preload="none" aria-label="NemoChonk release preview" data-src="media/nemochonk.mp4"></video>
+              <img src="media/nemochonk/19.webp" width="960" height="540" alt="NemoChonk's wireframe bird in front of a striped sun at 19 seconds">
+            </div>
+          </figure>
+        </div>
+        <div class="transport" id="transport" hidden>
+          <button type="button" class="play" id="play" aria-label="Play both previews" title="Play or pause both (Space)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="triangle" d="M7 4 20 12 7 20Z"/><path class="bars" d="M5 4H10V20H5ZM14 4H19V20H14Z"/></svg>
+          </button>
+          <button type="button" id="restart" class="restart" aria-label="Play both from the beginning" title="Play from the beginning">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5H6V19H4ZM19 5 8 12 19 19Z"/></svg>
+          </button>
+          <span class="clock" id="clock">00:19</span>
+          <input type="range" min="0" max="82" step="0.1" value="19" aria-label="Seek both previews" id="seek">
+          <span class="clock end">01:22</span>
+          <div class="sound" role="group" aria-label="Choose soundtrack">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 9H6L12 4V20L6 15H2ZM16 8Q20 12 16 16M19 5Q26 12 19 19"/></svg>
+            <button type="button" aria-pressed="true" data-audio="off">Mute</button>
+            <button type="button" aria-pressed="false" data-audio="0">Astra</button>
+            <button type="button" aria-pressed="false" data-audio="1">NemoChonk</button>
+          </div>
+        </div>
+        <p id="status" role="status" hidden></p>
+        <noscript><p>JavaScript enables synchronized playback. Watch the <a href="media/astra.mp4">Astra</a> and <a href="media/nemochonk.mp4">NemoChonk</a> clips separately.</p></noscript>
+        <div class="caption">
+          <strong id="scene">Wireframe sunset</strong>
+          <span>Recorded previews · 30 fps</span>
+          <a id="link" href="#t=19" title="Copy a link to this moment" hidden>Copy scene link <span aria-hidden="true">↗</span></a>
+        </div>
+        <nav id="reel" aria-label="Jump to matching frames"></nav>
+      </div>
+      <div class="originals">
+        <span>Watch the originals</span>
+        <a href="../">Run Astra in WebGL ↗</a>
+        <a href="https://github.com/Danmoreng/pelican-demo/releases/download/v1.0.0/Pelican.mp4">Astra 1080p60 ↓</a>
+        <a href="https://github.com/Danmoreng/pelican-demo/releases/download/benchmark-nemochonk-v1/Pelican-NemoChonk.mp4">NemoChonk 1080p60 ↓</a>
+      </div>
+    </section>
+    <section id="results" aria-labelledby="results-title">
+      <div class="heading">
+        <div><p class="eyebrow">01 / Results</p><h2 id="results-title">What fit in 20 KiB?</h2></div>
+        <p>Both programs generate the pictures and stereo music from code. The comparison above plays recordings of the final builds. The byte counts below cover the native programs alone.</p>
+      </div>
+      <table>
+        <thead><tr><th scope="col">Metric</th><th scope="col"><span class="mark a">A</span> Astra</th><th scope="col"><span class="mark b">B</span> NemoChonk</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Model</th><td>OpenAI Codex · reference run</td><td>Mistral 5 Nano · 95B A7B EXL3, local</td></tr>
+          <tr><th scope="row">Native target</th><td>Windows x64</td><td>Linux x86-64</td></tr>
+          <tr><th scope="row">Native size</th><td>19,968 bytes · 512 spare</td><td>19,816 bytes · 664 spare</td></tr>
+          <tr><th scope="row">Packing</th><td>Windows LZMS via Cabinet</td><td>XZ via system liblzma</td></tr>
+          <tr><th scope="row">Runtime checks</th><td>Offscreen render and loop checks</td><td>Virtual window and audio sink after two reviews</td></tr>
+          <tr><th scope="row">Full HD test</th><td>1.40 ms per frame on an RTX 5080 Laptop GPU with <code>glFinish</code></td><td>51.59 fps on an Intel Arc Pro B70, including RGB readback</td></tr>
+          <tr><th scope="row">Build records</th>
+            <td><a href="https://github.com/Danmoreng/pelican-demo/blob/main/docs/transcript.md">Translated conversation</a> · <a href="https://github.com/Danmoreng/pelican-demo/blob/main/docs/validation.md">Tests</a></td>
+            <td><a href="trace/">Interactive Pi trace</a> · <a href="https://github.com/Danmoreng/pelican-demo/blob/main/benchmarks/nemochonk/docs/validation.md">Tests</a></td>
+          </tr>
+          <tr><th scope="row">Download</th><td><a href="https://github.com/Danmoreng/pelican-demo/releases/tag/v1.0.0">Windows release ↗</a></td><td><a href="https://github.com/Danmoreng/pelican-demo/releases/tag/benchmark-nemochonk-v1">Linux release ↗</a></td></tr>
+        </tbody>
+      </table>
+      <p class="note">The GPUs, operating systems and timing methods differ. Both runs used text alone. Astra received a Windows override. NemoChonk’s brief replaced two references to missing screenshots. <a href="https://github.com/Danmoreng/pelican-demo/tree/main/benchmarks">Read the protocol ↗</a></p>
+    </section>
+    <section class="study" aria-labelledby="study-title">
+      <div>
+        <p class="eyebrow">02 / Local run</p>
+        <h2 id="study-title">The video worked.<br>The window was black.</h2>
+        <p>One Pi session on a single Intel Arc Pro B70 generated 291,210 tokens across 327 requests. Follow the 333 tool calls, the 46 images the model inspected and the two rounds of feedback.</p>
+        <a class="open" href="trace/">Explore the Pi trace <span aria-hidden="true">→</span></a>
+      </div>
+      <ol>
+        <li><a href="trace/#record-5"><strong>First attempt</strong><span>57m 51s · 20,264 B</span></a><p>The movie played. All 44 window samples were black, and the audio sink received zero bytes.</p></li>
+        <li><a href="trace/#record-430"><strong>Window and visuals</strong><span>19m 33s · 19,680 B</span></a><p>The window displayed the animation. In a short-write test the sound device received only 1,077 of 2,400 stereo frames.</p></li>
+        <li><a href="trace/#record-611"><strong>Audio repair</strong><span>6m 37s · 19,816 B</span></a><p>All 2,400 frames arrived in order. A longer test matched 9,737,606 samples across a loop. The MP4 stayed byte-identical.</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/Danmoreng/pelican-demo">Danmoreng / pelican-demo ↗</a>
+    <a href="https://github.com/Danmoreng/pelican-demo/blob/main/prompt.txt">Original brief</a>
+    <a href="https://github.com/Danmoreng/pelican-demo/tree/main/benchmarks#repeating-the-benchmark">Add a run</a>
+  </footer>
+</body>
+</html>

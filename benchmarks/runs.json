@@ -1,0 +1,112 @@
+{
+  "format": 1,
+  "brief": "prompt.txt",
+  "native_limit_bytes": 20480,
+  "duration_seconds": 82,
+  "output": [
+    1920,
+    1080
+  ],
+  "target_fps": 60,
+  "reference": "astra",
+  "runs": [
+    {
+      "id": "astra",
+      "name": "Astra (OpenAI Codex)",
+      "model_id": null,
+      "agent": "OpenAI Codex",
+      "platform": "Windows x64",
+      "prompt": "prompt.txt",
+      "override": "Target Windows instead of Linux. Referenced screenshots were unavailable.",
+      "input_images": 0,
+      "source": "src/host.cpp",
+      "evidence": "docs/validation.md",
+      "transcript": "docs/transcript.md",
+      "trace": null,
+      "release": "v1.0.0",
+      "inference": null,
+      "render_gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "measurement": "GPU finish after every 1080p frame, no presentation or readback",
+      "mean_frame_ms": 1.4,
+      "feedback_rounds": null,
+      "submissions": [
+        {
+          "stage": "reference-release",
+          "native_bytes": 19968,
+          "sha256": "9cbed94d939bc63431b95ee25097fffa1203d533620ee8fce68c1786aef30c18",
+          "window": "untested",
+          "live_audio": "untested",
+          "seam": "matched"
+        }
+      ],
+      "browser_port": {
+        "path": "docs/index.html",
+        "bytes": 16320,
+        "sha256": "c435656bea60a0823bcda07b9f2cd326097576a61f2072a65e3da3b34441bf76"
+      }
+    },
+    {
+      "id": "nemochonk",
+      "name": "Mistral 5 Nano / NemoChonk 95B A7B EXL3",
+      "model_id": "NemoChonk-Nano-95B-A7B-EXL3",
+      "agent": "Pi 1.5.0",
+      "platform": "Linux x86-64",
+      "prompt": "benchmarks/nemochonk/prompt.txt",
+      "override": null,
+      "input_images": 0,
+      "source": "benchmarks/nemochonk/demo/src/main.cpp",
+      "evidence": "benchmarks/nemochonk/docs/validation.md",
+      "transcript": "benchmarks/nemochonk/docs/transcript.md",
+      "trace": "benchmarks/nemochonk/trace/records.jsonl",
+      "release": "benchmark-nemochonk-v1",
+      "inference": {
+        "gpu": "Intel Arc Pro B70",
+        "weight_format": "EXL3 3.12 bpw",
+        "backend": "xe-serve",
+        "active_s": 5041.1,
+        "requests": 327,
+        "generated_tokens": 291210,
+        "tool_calls": 333,
+        "tool_errors": 18,
+        "image_reads": 46,
+        "details": "benchmarks/nemochonk/stats/summary.json"
+      },
+      "render_gpu": "Intel Arc Pro B70",
+      "measurement": "Full RGB readback after every 1080p frame, no presentation or encoding",
+      "full_hd_fps": 51.59,
+      "default_internal": [
+        960,
+        540
+      ],
+      "default_fps": 128.46,
+      "feedback_rounds": 2,
+      "submissions": [
+        {
+          "stage": "solo",
+          "native_bytes": 20264,
+          "sha256": "8a3516e0d422a39e76d2bcc170f72b9efe7571bae0f5f074de42ccc6dad10cc3",
+          "window": "black",
+          "live_audio": "silent",
+          "seam": null
+        },
+        {
+          "stage": "review-1",
+          "native_bytes": 19680,
+          "sha256": "5cb4471add1b850166e985e3244a404cdf7a19b9639a77364f9641408ba9a8ef",
+          "window": "passed-virtual",
+          "live_audio": "partial-write-failure",
+          "seam": null
+        },
+        {
+          "stage": "review-2",
+          "native_bytes": 19816,
+          "sha256": "1532b6ac0e6b65a937ee8a421d8e43caea60a8a774d624a704147da85839dba4",
+          "window": "passed-virtual",
+          "live_audio": "passed-virtual",
+          "seam": "matched"
+        }
+      ],
+      "browser_port": null
+    }
+  ]
+}

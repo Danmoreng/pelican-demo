@@ -1,12 +1,31 @@
-# Pelican
+# Pelican · The 20 KiB model benchmark
 
-**A pelican rides a bicycle through 82 seconds of computer graphics history. The whole demo fits in a 16,320-byte HTML file or a 19,968-byte Windows executable.**
+Give a coding agent a [written brief](prompt.txt) and an empty workspace. Can it make a pelican ride a bicycle through **82 seconds** of computer graphics history, score the ride and fit the native program in **20,480 bytes**?
 
-[**▶ Play in your browser**](https://danmoreng.github.io/pelican-demo/) · [Download the Windows x64 demo](https://github.com/Danmoreng/pelican-demo/releases/download/v1.0.0/Pelican-20K.exe) · [Videos, music and stills](https://github.com/Danmoreng/pelican-demo/releases/tag/v1.0.0)
+[**Compare both demos side by side**](https://danmoreng.github.io/pelican-demo/benchmarks/) · [Play Astra live in WebGL](https://danmoreng.github.io/pelican-demo/) · [Explore NemoChonk’s Pi trace](https://danmoreng.github.io/pelican-demo/benchmarks/trace/) · [Benchmark protocol](benchmarks/README.md)
 
-[![Play the demo. A cyan wireframe pelican rides a pink bicycle past a striped sunset, 19 seconds into the loop](docs/images/pelican.png)](https://danmoreng.github.io/pelican-demo/)
+| **Astra (OpenAI Codex)** · reference | **Mistral 5 Nano / NemoChonk** · local |
+| --- | --- |
+| [![Astra at 19 seconds. A cyan wireframe bird on a pink bicycle reflected on the grid](docs/benchmarks/media/astra/19.webp)](https://danmoreng.github.io/pelican-demo/benchmarks/#t=19) | [![NemoChonk at 19 seconds. A wireframe bird pedals across a striped sunset](docs/benchmarks/media/nemochonk/19.webp)](https://danmoreng.github.io/pelican-demo/benchmarks/#t=19) |
+| **19,968 bytes** · Windows x64 | **19,816 bytes** · Linux x86-64 |
+| [Windows EXE](https://github.com/Danmoreng/pelican-demo/releases/download/v1.0.0/Pelican-20K.exe) · [1080p60 video](https://github.com/Danmoreng/pelican-demo/releases/download/v1.0.0/Pelican.mp4) · [Source](src/host.cpp) | [Linux release](https://github.com/Danmoreng/pelican-demo/releases/tag/benchmark-nemochonk-v1) · [1080p60 video](https://github.com/Danmoreng/pelican-demo/releases/download/benchmark-nemochonk-v1/Pelican-NemoChonk.mp4) · [Source](benchmarks/nemochonk/demo/src/main.cpp) |
+| [Build journal](docs/making-of.md) · [Conversation](docs/transcript.md) · [Tests](docs/validation.md) | [Run report](benchmarks/nemochonk/README.md) · [Conversation](benchmarks/nemochonk/docs/transcript.md) · [Tests](benchmarks/nemochonk/docs/validation.md) |
 
-It starts with black outlines, a red bicycle and a yellow sun. The drawing snaps onto a four-shade LCD, rides through copper bars and a neon sunset, then takes off from a coastal road. The same bird flies through a fractal tunnel, a green terminal and a sky full of cyclists. At the end, a black hole brings everything back to the first drawing.
+The two frames above show the same second of the final renders. Jump to [the coast](https://danmoreng.github.io/pelican-demo/benchmarks/#t=25), [the fractal tunnel](https://danmoreng.github.io/pelican-demo/benchmarks/#t=34) or [the black hole](https://danmoreng.github.io/pelican-demo/benchmarks/#t=66) and switch soundtracks. The comparison plays recorded previews. [Astra’s standalone WebGL version](docs/web.md) renders live in **16,320 bytes**.
+
+## What the benchmark found
+
+Both native programs fit. **The first NemoChonk build also fit**, at 20,264 bytes. Its MP4 played, but all 44 window samples were black and the audio sink received nothing. After [two reviews](benchmarks/nemochonk/docs/validation.md), the window worked and a virtual audio test matched 9,737,606 samples across a loop. The final audio fix left the MP4 byte-for-byte unchanged.
+
+The local run used **NemoChonk 95B A7B EXL3** on one Intel Arc Pro B70. The [interactive session](https://danmoreng.github.io/pelican-demo/benchmarks/trace/) covers 327 requests, 291,210 generated tokens, 333 tool calls and 46 images the model inspected. Download the [public Pi JSONL and statistics](https://github.com/Danmoreng/pelican-demo/releases/download/benchmark-nemochonk-v1/Pelican-NemoChonk-Trace.zip) or [the complete Linux package](https://github.com/Danmoreng/pelican-demo/releases/download/benchmark-nemochonk-v1/Pelican-NemoChonk-Release.zip).
+
+Astra is the reference run. Its published transcript is an English translation. The two runs used different platforms, feedback and hardware. Neither agent received reference images. The [comparison notes](benchmarks/README.md) separate first submissions from repairs, explain the two prompt edits and show how to [add another run](benchmarks/README.md#repeating-the-benchmark).
+
+## Astra · Windows and WebGL
+
+The root source tree and build instructions below belong to Astra. For the other implementation, see the [NemoChonk Linux build](benchmarks/nemochonk/README.md#build-and-play-on-linux-x86-64).
+
+Astra’s demo starts with black outlines, a red bicycle and a yellow sun. The drawing snaps onto a four-shade LCD, rides through copper bars and a neon sunset, then takes off from a coastal road. The same bird flies through a fractal tunnel, a green terminal and a sky full of cyclists. At the end, a black hole brings everything back to the first drawing.
 
 Both versions generate the pictures and the stereo score from the same GLSL sources. The demo has no external textures, meshes, fonts, samples or video files.
 
